@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JumperTeOdia · Gaming, anime y entretenimiento</title>
+<meta name="description" content="Gaming, anime y entretenimiento. Mis series de League of Legends, eFootball y más, todas en un solo lugar.">
+<link rel="icon" type="image/jpeg" href="Logo/Teto1.jpg">
+
+<!-- Vista previa al compartir el link (Discord, WhatsApp, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="JumperTeOdia · Gaming, anime y entretenimiento">
+<meta property="og:description" content="Mis series de League of Legends, eFootball y más, todas en un solo lugar.">
+<meta property="og:url" content="https://angelhuaman13.github.io/ProyectoTeto/">
+<meta property="og:image" content="https://angelhuaman13.github.io/ProyectoTeto/BannerTeto.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07040a">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -18,39 +30,68 @@
   <a class="btn main" href="https://www.tiktok.com/@jumpiteodia" target="_blank" rel="noopener">TikTok</a>
   <a class="btn" href="https://www.youtube.com/@JumpiTeOdia" target="_blank" rel="noopener">YouTube</a>
   <a class="btn" href="https://discord.gg/wE65eaHNh" target="_blank" rel="noopener">Discord</a>
-  <a class="btn" href="https://github.com/AngelHuaman13/ProyectoTeto" target="_blank" rel="noopener">GitHub</a>
+  <a class="btn" href="img/Quiz/quiz.html">🎮 Quiz</a>
+  <a class="btn oro" href="#salon">👑 Salón de la fama</a>
 </nav>
 
-<section class="presentacion">
-  <img src="Logo/Teto1.jpg" alt="Avatar de JumperTeOdia">
-  <div>
+<section class="historia" id="historia">
+  <div class="historia-texto">
+    <h2>Mi historia</h2>
+    <p>Soy Jumper, y por aquí me conoces como JumperTeOdia. Hago contenido de gaming, anime y entretenimiento, y Teto es la cara que me acompaña en cada video.</p>
+    <p>Empecé compartiendo mis partidas de League of Legends y mi camino por las clasificatorias: de Oro IV a Diamante 2, hasta llegar a Maestro. Ahora voy por Challenger, y cada día lo subo a TikTok.</p>
+    <p>Además de LoL juego eFootball, pruebo otros juegos y armo eventos con la comunidad, como la Noche de Máscaras de Halloween.</p>
+    <p>Nada de esto sería igual sin quienes me acompañan. Si quieres jugar conmigo, opinar sobre el próximo video o solo pasar el rato, te espero en el Discord.</p>
+  </div>
+  <img src="Logo/Teto2.jpg" alt="Teto, la mascota de JumperTeOdia">
+</section>
+
+<div class="layout">
+  <aside class="sidebar">
+    <img src="Logo/Teto1.jpg" alt="Avatar de JumperTeOdia">
     <h1>JumperTeOdia</h1>
-    <p>Subo mis partidas de League of Legends y eFootball, mis retos y todo lo que me divierte del gaming y el anime. Aquí tienes mis videos ordenados para que encuentres lo que buscas.</p>
+    <p>Subo mis partidas de League of Legends y eFootball, mis retos y todo lo que me divierte del gaming y el anime.</p>
     <div class="etiquetas">
       <span>League of Legends</span>
       <span>eFootball</span>
       <span>Anime</span>
     </div>
-  </div>
+    <p id="estadisticas" class="estadisticas"></p>
+    <input id="buscador" type="search" placeholder="Buscar un video o una serie  ( / )" aria-label="Buscar videos">
+    <div id="categorias" class="filtros" role="group" aria-label="Filtrar por categoría"></div>
+  </aside>
+
+  <main id="videos">
+    <div id="proximo" class="proximo" hidden></div>
+    <div id="extra">
+      <section id="destacado" class="destacado" hidden></section>
+      <section id="ruta" class="ruta" hidden></section>
+    </div>
+    <div id="lista"></div>
+    <p id="vacio" class="vacio" hidden>No encontré ningún video con esa búsqueda.</p>
+  </main>
+</div>
+
+<section class="salon" id="salon">
+  <h2>Salón de la fama</h2>
+  <p>Gracias a las personas que hacen crecer el canal con su apoyo.</p>
+  <div id="salon-lista" class="salon-lista"></div>
 </section>
 
-<main>
-  <section id="videos">
-  <h2>Mis videos</h2>
-  <input id="buscador" type="search" placeholder="Buscar un video o una serie" aria-label="Buscar videos">
-  <div id="categorias" class="filtros" role="group" aria-label="Filtrar por categoría"></div>
-  <div id="lista"></div>
-  <p id="vacio" class="vacio" hidden>No encontré ningún video con esa búsqueda.</p>
+<section class="discord" id="comunidad">
+  <h2>Únete a la comunidad</h2>
+  <p>Chatea conmigo, juega con otros y entérate primero de los directos.</p>
+  <a class="btn main" href="https://discord.gg/wE65eaHNh" target="_blank" rel="noopener">Entrar al Discord</a>
 </section>
 
-  <section class="discord" id="comunidad">
-    <h2>Únete a la comunidad</h2>
-    <p>Chatea conmigo, juega con otros y entérate primero de los directos.</p>
-    <a class="btn main" href="https://discord.gg/wE65eaHNh" target="_blank" rel="noopener">Entrar al Discord</a>
-  </section>
-</main>
+<footer>
+  <button id="compartir" class="btn" type="button">Compartir mi web</button>
+  <p class="contacto">¿Quieres escribirme? Búscame en <a href="https://discord.gg/wE65eaHNh" target="_blank" rel="noopener">Discord</a> o <a href="https://www.tiktok.com/@jumpiteodia" target="_blank" rel="noopener">TikTok</a></p>
+  <p>© 2026 JumperTeOdia · Gracias por tu apoyo</p>
+</footer>
 
-<footer>© 2026 JumperTeOdia · Gracias por tu apoyo</footer>
+<button id="arriba" class="arriba" type="button" aria-label="Volver arriba">
+  <img src="Logo/Teto1.jpg" alt="">
+</button>
 
 <script src="videos.js"></script>
 <script src="main.js"></script>

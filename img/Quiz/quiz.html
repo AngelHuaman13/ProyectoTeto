@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz · ¿Cuánto conoces a JumperTeOdia?</title>
+<link rel="icon" type="image/jpeg" href="../../Logo/Teto1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<nav class="links" aria-label="Navegación">
+  <a class="btn" href="../../index.html">← Volver a la web</a>
+  <a class="btn main" href="https://www.tiktok.com/@jumpiteodia" target="_blank" rel="noopener">TikTok</a>
+  <a class="btn" href="https://discord.gg/wE65eaHNh" target="_blank" rel="noopener">Discord</a>
+</nav>
+
+<main class="quiz">
+
+  <section id="inicio" class="quiz-caja">
+    <img class="quiz-avatar" src="../../Logo/Teto1.jpg" alt="Teto">
+    <h1>¿Cuánto conoces a JumperTeOdia?</h1>
+    <p>Responde las preguntas y descubre qué tan fan eres.</p>
+    <button id="empezar" class="btn main" type="button">Empezar</button>
+  </section>
+
+  <section id="juego" class="quiz-caja" hidden>
+    <div class="progreso"><div id="barra"></div></div>
+    <p id="contador" class="contador-quiz"></p>
+    <h2 id="pregunta"></h2>
+    <div id="opciones" class="opciones"></div>
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+    <button id="siguiente" class="btn main" type="button" hidden>Siguiente</button>
+  </section>
+
+  <section id="final" class="quiz-caja" hidden>
+    <img id="final-img" class="final-img" alt="">
+    <h2 id="final-titulo"></h2>
+    <p id="final-puntaje" class="puntaje"></p>
+    <p id="final-record" class="record"></p>
+    <p id="final-texto"></p>
+    <div class="final-botones">
+      <button id="repetir" class="btn main" type="button">Repetir</button>
+      <button id="compartir-quiz" class="btn" type="button">Compartir resultado</button>
+      <a class="btn" href="../../index.html">Volver a la web</a>
+    </div>
+  </section>
+
+</main>
+
+<script src="preguntas.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
